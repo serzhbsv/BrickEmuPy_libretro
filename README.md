@@ -1,1 +1,1 @@
-# BrickEmuPy_libretro
+# ported BrickEmuPy for cpp libretro
